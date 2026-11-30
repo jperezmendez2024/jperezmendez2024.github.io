@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Weekly Work</title>
+
+<style>
+body {
+font-family: Arial, sans-serif;
+background-color: #f0f4f8;
+margin: 0;
+padding: 20px;
+}
+
+header {
+background-color: #306998;
+color: white;
+text-align: center;
+padding: 30px;
+}
+
+main {
+max-width: 850px;
+background-color: white;
+margin: 25px auto;
+padding: 25px;
+border-radius: 10px;
+}
+
+h2 {
+color: #306998;
+}
+
+.week {
+background-color: #e8f1fa;
+padding: 15px;
+margin: 15px 0;
+border-radius: 8px;
+}
+
+a {
+color: #306998;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>My Weekly Work</h1>
+<p>My Class Assignments and Activities</p>
+</header>
+
+<main>
+
+<h2>Introduction</h2>
+
+<p>
+This page contains links to my weekly assignments,
+class activities, and projects. It shows my progress
+and what I have learned throughout the school year.
+</p>
+
+<div class="week">
+<h2>Week 1</h2>
+<p>Introduction to HTML and website structure.</p>
+<a href="#">View Week 1 Work</a>
+</div>
+
+<div class="week">
+<h2>Week 2</h2>
+<p>Learning HTML tags and elements.</p>
+<a href="#">View Week 2 Work</a>
+</div>
+
+<div class="week">
+<h2>Week 3</h2>
+<p>Learning CSS and the Box Model.</p>
+<a href="#">View Week 3 Work</a>
+</div>
+
+<div class="week">
+<h2>Week 4</h2>
+<p>Learning Python types and variables.</p>
+<a href="#">View Week 4 Work</a>
+</div>
+
+<div class="week">
+<h2>Week 5</h2>
+<p>Learning Python conditional statements and loops.</p>
+<a href="#">View Week 5 Work</a>
+</div>
+
+<h2>My Progress</h2>
+
+<p>
+I am improving my programming skills by practicing
+HTML, CSS, and Python. Every assignment helps me
+learn something new.
+</p>
+
+<p><a href="index.html">Back to Home Page</a></p>
+
+</main>
+
+</body>
+</html>
