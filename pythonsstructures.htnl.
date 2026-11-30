@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Python Command Structures</title>
+
+<style>
+body {
+font-family: Arial, sans-serif;
+background-color: #f0f4f8;
+margin: 0;
+padding: 20px;
+}
+
+header {
+background-color: #306998;
+color: white;
+text-align: center;
+padding: 25px;
+}
+
+main {
+background-color: white;
+padding: 25px;
+margin: 20px auto;
+max-width: 800px;
+border-radius: 10px;
+}
+
+h2 {
+color: #306998;
+}
+
+pre {
+background-color: #eeeeee;
+padding: 15px;
+border-radius: 8px;
+overflow-x: auto;
+}
+
+a {
+color: #306998;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Python Command Structures</h1>
+<p>Learning If, Elif, and Else Statements</p>
+</header>
+
+<main>
+
+<h2>What are Conditional Statements?</h2>
+
+<p>
+Conditional statements allow Python to make decisions.
+They execute different code depending on whether a
+condition is true or false.
+</p>
+
+<h2>1. IF Statement</h2>
+
+<p>The if statement runs code when a condition is true.</p>
+
+<pre>
+age = 18
+
+if age >= 18:
+print("You are an adult")
+</pre>
+
+<h2>2. ELIF Statement</h2>
+
+<p>
+The elif statement checks another condition if the
+previous condition was false.
+</p>
+
+<pre>
+grade = 85
+
+if grade >= 90:
+print("A")
+elif grade >= 80:
+print("B")
+</pre>
+
+<h2>3. ELSE Statement</h2>
+
+<p>
+The else statement runs when none of the previous
+conditions are true.
+</p>
+
+<pre>
+temperature = 50
+
+if temperature > 70:
+print("It is warm")
+else:
+print("It is cold")
+</pre>
+
+<h2>Complete Example</h2>
+
+<pre>
+grade = 75
+
+if grade >= 90:
+print("Excellent!")
+elif grade >= 70:
+print("Good job!")
+else:
+print("Keep practicing!")
+</pre>
+
+<h2>Why Are They Important?</h2>
+
+<p>
+If, elif, and else statements help programmers
+create decisions and make programs interactive.
+</p>
+
+<p><a href="index.html">Back to Home Page</a></p>
+
+</main>
+
+</body>
+</html>
