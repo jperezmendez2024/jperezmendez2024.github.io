@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Python Loops</title>
+
+<style>
+body {
+font-family: Arial, sans-serif;
+background-color: #f0f4f8;
+margin: 0;
+padding: 20px;
+}
+
+header {
+background-color: #306998;
+color: white;
+text-align: center;
+padding: 25px;
+}
+
+main {
+background-color: white;
+max-width: 800px;
+margin: 20px auto;
+padding: 25px;
+border-radius: 10px;
+}
+
+h2 {
+color: #306998;
+}
+
+pre {
+background-color: #eeeeee;
+padding: 15px;
+border-radius: 8px;
+overflow-x: auto;
+}
+
+a {
+color: #306998;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Python Loops</h1>
+<p>Learning For and While Loops</p>
+</header>
+
+<main>
+
+<h2>What are Loops?</h2>
+
+<p>
+Loops are used to repeat a block of code
+multiple times. Python has two main types
+of loops: for loops and while loops.
+</p>
+
+<h2>1. For Loop</h2>
+
+<p>
+A for loop repeats code for each item
+in a sequence.
+</p>
+
+<pre>
+for number in range(1, 6):
+print(number)
+</pre>
+
+<p>Output: 1, 2, 3, 4, 5</p>
+
+<h2>2. While Loop</h2>
+
+<p>
+A while loop repeats code as long as
+a condition is true.
+</p>
+
+<pre>
+count = 1
+
+while count <= 5:
+print(count)
+count += 1
+</pre>
+
+<p>Output: 1, 2, 3, 4, 5</p>
+
+<h2>3. Why Are Loops Important?</h2>
+
+<p>
+Loops save time because programmers
+do not need to write the same code
+many times.
+</p>
+
+<h2>4. Real World Example</h2>
+
+<pre>
+fruits = ["Apple", "Banana", "Orange"]
+
+for fruit in fruits:
+print(fruit)
+</pre>
+
+<h2>Conclusion</h2>
+
+<p>
+For and while loops help programmers
+repeat instructions and make programs
+more efficient.
+</p>
+
+<p><a href="index.html">Back to Home Page</a></p>
+
+</main>
+
+</body>
+</html>
+
